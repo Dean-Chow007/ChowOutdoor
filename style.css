@@ -127,3 +127,4 @@ header b{display:flex;align-items:center;gap:10px}
 :root[data-theme="dark"] .logo{filter:brightness(0) invert(.92)}
 .chosen{margin:0 0 14px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent) 12%,transparent);border-left:4px solid var(--accent2)}
 .chosen b{color:var(--accent);font-family:var(--serif);font-size:1.15rem}
+.advice{padding:10px 14px;border-radius:12px;background:color-mix(in srgb,var(--accent2) 16%,transparent);border-left:4px solid var(--accent2);margin:10px 0}
